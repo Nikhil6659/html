@@ -1,0 +1,21 @@
+/* class selector */
+.Trader{
+    color: red;
+}
+
+/* id selector */
+#idstyle {
+    color: pink;
+
+}
+
+/* universal selector */
+
+* {
+    color: gold;
+}
+h5{
+    color: black;
+    background-color: blueviolet;
+    font-size: 20px;
+}

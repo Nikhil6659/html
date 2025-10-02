@@ -1,0 +1,57 @@
+h1{
+    color: red;
+}
+/* pseudo classes */
+p:hover{
+    background-color: yellowgreen;
+    color: black;
+}
+
+a:link{
+    /* unvisited link */
+    color: gray;
+}
+
+a:visited{
+    /* visited link */
+    color: blueviolet;
+}
+
+a:hover{
+    /* mouse over link */
+    color: rgb(16, 166, 166);
+}
+
+a:active{
+    /* selected link */
+    color: rgb(38, 199, 38);
+}
+   /* pseudo element */
+h2::first-line{
+    color: orchid;
+}
+
+.new::before{
+    content: " Trade in all index";
+    color:aqua
+}
+h4::after{
+    content: "Good Bye";
+    color: purple;
+}
+
+h2::selection{
+    color: aquamarine;
+}
+
+img{
+    opacity: 0.5;
+     height: 300px;
+    width:300px;
+
+}
+
+img:hover{
+    opacity: 1.0;
+
+}

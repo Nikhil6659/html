@@ -1,0 +1,30 @@
+<Html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Graphics Tag</title>
+    </head>   
+        <body>
+            <h1>Graphics Tag</h1>
+            <h2>Using Canvas </h2>
+            <canvas id="myCanvas" width="300" height="300" style="border:1px solid #000000;">
+                Your browser does not support the HTML canvas tag.
+              </canvas>
+              
+              <script>
+                var canvas = document.getElementById("myCanvas");
+                var ctx = canvas.getContext("2d");
+                ctx.beginPath();
+                ctx.moveTo(0, 0);      
+                ctx.lineTo(300,300);
+                ctx.moveTo(150,0);
+                ctx.lineTo(300,120);
+                ctx.moveTo(120,300);
+                ctx.lineTo(0,150);
+                ctx.moveTo(300,150);
+                ctx.lineTo(150,300);
+               ctx.moveTo(150,0);
+               ctx.lineTo(120,300);
+                ctx.stroke();
+              </script>
+        </body>

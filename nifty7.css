@@ -1,0 +1,44 @@
+  /* this is a transition property  */
+  /* div{
+    width: 100px;
+    height: 200px;
+    background-color: aquamarine;
+    transition: 5s;
+    transition-timing-function: linear;
+    transition-delay: 2s;
+}
+
+div:hover{
+    background-color: blueviolet;
+    width: 200px;
+    height: 300px;
+}  */
+  /* this is a animation property */ 
+ .box1{
+    width: 100px;
+    height: 100px;
+    animation: trader;
+    animation-duration: 10s;
+    background-color: black;
+    animation-iteration-count: 2;
+}
+
+.box2{
+     width: 100px;
+    height: 100px;
+    animation: trader;
+    animation-duration: 5s;
+    background-color: rgb(183, 17, 17);
+    animation-iteration-count: infinite;
+}
+
+@keyframes trader{
+    from{
+        background-color: aqua;
+        border: 2px solid black;
+    }
+    to {
+        background-color: chocolate;
+        border: 2px solid red;
+    }
+} 

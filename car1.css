@@ -1,0 +1,47 @@
+.t1 h1{
+    position: relative;
+    top: 160px;
+    padding-left: 130px;
+    font-size: 3.5rem;
+    color: rgb(0, 0, 0);
+    display: flex;
+    font-weight: bold;
+    font-family: Muli;
+}
+
+.t2{
+    display: inline;
+    position: relative;
+    top: 120px;
+    padding-left: 130px;
+    font-size: 2rem;
+    color: rgb(0, 0, 0);
+    display: flex;
+    font-weight: 400;
+    font-family: Muli;
+}
+
+.t4{
+    position: relative;
+    left: 280px;
+    top: -60px;
+}
+
+.t3{
+     display: inline;
+    position: relative;
+    top: 100px;
+    padding-left: 130px;
+    font-size: 1rem;
+    color: rgb(0, 0, 0);
+    display: flex;
+    font-weight: 400;
+    font-family: Muli;
+}
+
+li{
+    background-color: #fff2eb;
+    display: flex;
+    width:350px;
+    padding-top: 10px;
+}

@@ -1,0 +1,51 @@
+  /* .container{
+    background-color: aqua;
+    border: 2px solid black;
+}     */
+  /* This is a simple use in a media */
+/* @media(max-width: 1080px){
+    .container{
+        background-color: blueviolet;
+        border: 2px solid red;
+    }
+ }  */
+ /* There are three types of media Query */
+
+    /* @media  screen and (min-width:700px) and (max-width:1020px) {
+    .container{
+            background-color: brown;
+            border: 2px solid orange;
+    } 
+}  */
+
+
+  /* @media  all and (max-width:800px) {
+    .container{
+            background-color: rgb(215, 99, 16);
+            border: 2px solid rgb(255, 0, 157);
+    }
+    
+}    */
+  /* @media print and (min-width: 400px){
+    .container{
+        background-color:red;
+        border: 2px solid black;
+
+    }
+
+}    */
+
+/* Types of orientation */
+ @media (min-width: 400px) and (orientation: landscape){
+    .container{
+        background-color: blue;
+        border: 2px solid black;
+    }
+} 
+ 
+/* @media (max-width: 800px) and (orientation: portrait){
+    .container{
+        background-color: purple;
+        border: 2px solid black;
+    }
+} */
